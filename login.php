@@ -1,0 +1,1 @@
+<?php $page='home'; $_GET['page']='home'; require __DIR__.'/index.php'; ?>
